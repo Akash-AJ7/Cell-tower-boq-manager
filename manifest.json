@@ -1,0 +1,31 @@
+{
+  "id": "./index.php",
+  "name": "Cell Tower Bill of Materials",
+  "short_name": "Tower BOQ",
+  "description": "Create a cell tower bill of materials and download it as an Excel file.",
+  "start_url": "./login.php",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#1f4e78",
+  "icons": [
+    {
+      "src": "icons/tower-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/tower-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/tower-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

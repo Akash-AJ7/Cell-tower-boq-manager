@@ -1,0 +1,4 @@
+/config.php
+/storage/users.json
+/storage/users.lock
+/storage/users.json.tmp.*

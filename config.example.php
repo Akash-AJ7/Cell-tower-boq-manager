@@ -1,0 +1,4 @@
+<?php
+return [
+    'admin_setup_key' => 'REPLACE_WITH_A_RANDOM_SECRET_OF_AT_LEAST_32_CHARACTERS',
+];

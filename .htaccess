@@ -1,0 +1,14 @@
+Options -Indexes
+DirectoryIndex index.php
+AddType application/manifest+json .json
+
+RewriteEngine On
+RewriteRule (^|/)\.git(?:/|$) - [F,L,NC]
+RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:\d+)?$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https [NC]
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+
+<FilesMatch "^config\.php$">
+    Require all denied
+</FilesMatch>
